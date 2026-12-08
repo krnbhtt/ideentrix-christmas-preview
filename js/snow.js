@@ -20,8 +20,8 @@
     canvas.style.width = width + "px";
     canvas.style.height = height + "px";
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    var count = Math.min(140, Math.max(36, Math.floor(width / 12)));
-    if (reduce) count = Math.min(28, count);
+    var count = Math.min(70, Math.max(22, Math.floor(width / 22)));
+    if (reduce) count = Math.min(16, count);
     flakes = [];
     for (var i = 0; i < count; i += 1) {
       flakes.push(makeFlake(true));

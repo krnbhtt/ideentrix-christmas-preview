@@ -5,12 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>This Christmas, Build a Website That Shines | Ideentrix</title>
   <meta name="description" content="Ideentrix helps US small businesses launch a website that looks sharp and loads fast. Request a free preview of the holiday campaign.">
-  <meta name="theme-color" content="#07111f">
+  <meta name="theme-color" content="#0a1624">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Manrope:wght@400;500;650;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
   <script>
     (function () {
@@ -66,18 +65,26 @@
           <div class="stars-b"></div>
         </div>
       </div>
-      <div class="layer layer-village">
+      <div class="layer layer-village" aria-hidden="true">
         <div class="scroll-layer">
           <div class="mouse-layer">
-            <img src="assets/hero.webp" alt="" width="1280" height="720" fetchpriority="high">
+            <div class="glow-ground"></div>
+            <div class="village">
+              <div class="house"></div>
+              <div class="house tall"></div>
+              <div class="house church"><span class="spire"></span></div>
+              <div class="house wide"></div>
+              <div class="house"></div>
+              <div class="house tall"></div>
+            </div>
           </div>
         </div>
       </div>
       <div class="layer layer-trees" aria-hidden="true">
         <div class="scroll-layer">
           <div class="mouse-layer">
-            <img class="tree tree-a" src="assets/trees.webp" alt="" width="754" height="814">
-            <img class="tree tree-b" src="assets/trees.webp" alt="" width="754" height="814">
+            <div class="pine pine-a"><i></i><i></i><i></i><i></i><span class="lights"></span></div>
+            <div class="pine pine-b"><i></i><i></i><i></i><i></i><span class="lights"></span></div>
           </div>
         </div>
       </div>
@@ -85,11 +92,26 @@
       <div class="spark-layer" aria-hidden="true"></div>
       <div class="santa-scroll xmas-only" aria-hidden="true">
         <div class="santa-fly">
-          <img class="santa" src="assets/santa.webp" alt="" width="1072" height="457">
+          <div class="sleigh">
+            <div class="sack"></div>
+            <div class="body"></div>
+            <div class="rail"></div>
+            <div class="deer"></div>
+          </div>
         </div>
       </div>
-      <canvas class="ornament" id="ornament" width="150" height="150" aria-hidden="true"></canvas>
+      <div class="ornament" aria-hidden="true">
+        <div class="gift-spin">
+          <div class="lid"></div>
+          <div class="bow"></div>
+          <div class="cube"></div>
+        </div>
+      </div>
       <div class="hero-copy">
+        <a class="brand-mark" href="index.html" aria-label="Ideentrix home">
+          <img src="assets/logo.webp" alt="" width="520" height="416">
+          <span>Ideentrix</span>
+        </a>
         <p class="eyebrow">US small-business campaign</p>
         <h1>
           <span class="xmas-only">This Christmas,<br>Build a Website<br>That Shines!</span>
@@ -106,17 +128,17 @@
       </div>
     </section>
 
-    <section class="band packages scene scene-hills" id="packages">
+    <section class="band packages scene" id="packages">
       <div class="wrap">
         <div class="section-head">
-          <div class="wood-sign posted swing"><h2>Our Packages</h2></div>
+          <div class="section-mark swing"><h2>Our Packages</h2></div>
           <p class="lede">Three ways to show up online. Names and what is included — we talk through a fit on a free preview, with no price list on this page.</p>
         </div>
         <div class="package-layout">
           <div class="present-grid">
             <article class="present" data-tone="red" id="starter">
               <div class="present-scene">
-                <div class="gift-photo" aria-hidden="true"><img src="assets/gift-red.webp" alt="" width="359" height="478"><span class="pop-lid"></span></div>
+                <div class="gift-base" aria-hidden="true"><div class="lid"></div><div class="box"></div></div>
                 <div class="pop-card tilt">
                   <h3>Starter Website</h3>
                   <p class="for">A clear first impression for a new or local business.</p>
@@ -136,7 +158,7 @@
             </article>
             <article class="present" data-tone="green" id="business">
               <div class="present-scene">
-                <div class="gift-photo" aria-hidden="true"><img src="assets/gift-green.webp" alt="" width="359" height="478"><span class="pop-lid"></span></div>
+                <div class="gift-base" aria-hidden="true"><div class="lid"></div><div class="box"></div></div>
                 <div class="pop-card tilt">
                   <p class="badge">Most Popular</p>
                   <h3>Business Website</h3>
@@ -157,7 +179,7 @@
             </article>
             <article class="present" data-tone="blue" id="growth">
               <div class="present-scene">
-                <div class="gift-photo" aria-hidden="true"><img src="assets/gift-blue.webp" alt="" width="359" height="478"><span class="pop-lid"></span></div>
+                <div class="gift-base" aria-hidden="true"><div class="lid"></div><div class="box"></div></div>
                 <div class="pop-card tilt">
                   <h3>Growth Website</h3>
                   <p class="for">For a business ready to sell, book, and measure.</p>
@@ -176,17 +198,26 @@
               </div>
             </article>
           </div>
-          <div class="snowman-wrap">
-            <img class="snowman-figure" src="assets/snowman.webp" alt="A snowman in a black top hat and red scarf, waving" width="692" height="1002">
+          <div class="snowman-wrap" aria-hidden="true">
+            <div class="snowman" role="img" aria-label="Snowman waving">
+              <div class="ball base"></div>
+              <div class="ball mid"></div>
+              <div class="ball head"></div>
+              <div class="hat"></div>
+              <div class="scarf"></div>
+              <div class="nose"></div>
+              <div class="eye l"></div>
+              <div class="eye r"></div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="band scene scene-village" id="scratch">
+    <section class="band scene" id="scratch">
       <div class="wrap scratch-layout">
         <div class="scratch-copy">
-          <div class="wood-sign posted swing"><h2>Scratch &amp; Win</h2></div>
+          <div class="section-mark swing"><h2>Scratch &amp; Win</h2></div>
           <p>Scratch the gold foil to reveal a seasonal offer for your free preview. It is a campaign placeholder, not a published discount, until Ideentrix confirms it in writing.</p>
           <button type="button" class="btn btn-ghost" id="revealOffer">Reveal offer</button>
           <p class="sr-only" id="scratchStatus" aria-live="polite"></p>
@@ -200,14 +231,14 @@
             </div>
             <canvas id="scratchCanvas" aria-hidden="true"></canvas>
           </div>
-          <img class="scratch-hand" src="assets/scratch-hand.webp" alt="" width="473" height="724">
+          <div class="scratch-hand" aria-hidden="true"></div>
         </div>
       </div>
     </section>
 
-    <section class="band process scene scene-hills" id="process">
+    <section class="band process scene" id="process">
       <div class="wrap section-head">
-        <div class="wood-sign posted swing"><h2>Our Process</h2></div>
+        <div class="section-mark swing"><h2>Our Process</h2></div>
         <p class="lede">A simple path from the first conversation to a site you can run.</p>
       </div>
       <div class="lights" aria-hidden="true">
@@ -239,9 +270,12 @@
     </section>
 
     <section class="cta-band">
-      <img class="cta-bg" src="assets/scene-village.webp" alt="" width="1280" height="720" loading="lazy">
       <div class="cta-layout wrap">
-        <img class="laptop-gifts" src="assets/laptop-gifts.webp" alt="A glowing laptop surrounded by wrapped gifts in the snow" width="1000" height="458">
+        <div class="device" aria-hidden="true">
+          <div class="gifts">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
         <div class="cta-copy">
           <h2 class="xmas-only">Make this Christmas count for your business!</h2>
           <h2 class="ny-only">Start the year with a website you are proud of.</h2>
@@ -319,7 +353,6 @@
       </div>
       <p class="hint">A short motion preview made on this page. No external video is loaded.</p>
       <div class="stage" id="reel">
-        <img src="assets/hero.webp" alt="" width="1280" height="720">
         <div class="captions">
           <p class="cap" style="--i:0">This Christmas, build a website that shines.</p>
           <p class="cap" style="--i:1">Starter, Business, and Growth — a fit, not a price tag.</p>
@@ -338,6 +371,5 @@
   <script src="js/snow.js" defer></script>
   <script src="js/ui.js" defer></script>
   <script src="js/motion.js" defer></script>
-  <script type="module" src="js/ornament.js"></script>
 </body>
 </html>

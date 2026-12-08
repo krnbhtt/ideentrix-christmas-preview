@@ -29,12 +29,12 @@
 
   if (hero && hasScroll && !reduce && !cssParallax) {
     gsap.to(".layer-village .scroll-layer", {
-      yPercent: 10,
+      yPercent: 8,
       ease: "none",
       scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: true }
     });
     gsap.to(".layer-trees .scroll-layer", {
-      yPercent: 18,
+      yPercent: 14,
       ease: "none",
       scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: true }
     });
@@ -53,11 +53,11 @@
       onUpdate: function () {
         if (!sparkLayer || root.classList.contains("motion-paused")) return;
         var now = performance.now();
-        if (now - lastSpark < 70) return;
+        if (now - lastSpark < 90) return;
         lastSpark = now;
-        var img = santaFly.querySelector("img");
-        if (!img || !hero) return;
-        var r = img.getBoundingClientRect();
+        var craft = santaFly.querySelector(".sleigh") || santaFly;
+        if (!craft || !hero) return;
+        var r = craft.getBoundingClientRect();
         var h = hero.getBoundingClientRect();
         var spark = document.createElement("i");
         spark.className = "spark";
@@ -68,7 +68,7 @@
       }
     });
     gsap.to(".santa-scroll", {
-      y: -70,
+      y: -56,
       ease: "none",
       scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: true }
     });
@@ -214,7 +214,7 @@
         ctx.fillRect(Math.random() * w, Math.random() * h, 2, 2);
       }
       ctx.fillStyle = "rgba(62, 40, 12, 0.82)";
-      ctx.font = "700 20px Outfit, sans-serif";
+      ctx.font = "700 20px Manrope, sans-serif";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
       ctx.fillText("Scratch here", w / 2, h / 2);

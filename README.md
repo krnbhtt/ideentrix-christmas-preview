@@ -14,7 +14,7 @@ A static, multi-page marketing prototype for the Ideentrix campaign **This Chris
 | `contact.html` | Inquiry form and studio details |
 | `contact.php` | Form handler. The only server file |
 
-Shared files live in `css/`, `js/`, and `assets/`.
+Shared files live in `css/`, `js/`, and `assets/`. The holiday scenery is drawn with CSS and a light canvas (snow, scratch foil) so the site stays fast. The only raster assets are the Ideentrix logo and favicon.
 
 ## Deploy to Hostinger
 
@@ -39,8 +39,7 @@ php -S localhost:8080
 Loaded from a CDN. Nothing is bundled.
 
 - [GSAP 3.12.7](https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js) and ScrollTrigger, for the sleigh, scroll reveals, the string of lights, and the count-up.
-- [Three.js 0.160.0](https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js), for the small spinning gift on the home hero. If the module fails to load, the canvas is removed and the rest of the page still works.
-- [Google Fonts](https://fonts.google.com/) Fraunces and Outfit.
+- [Google Fonts](https://fonts.google.com/) Fraunces and Manrope.
 
 Parallax on the hero uses CSS scroll-driven animations where the browser supports them, and GSAP where it does not. Snow and the scratch-off foil are canvas. Card tilt is CSS 3D. There is no Lottie file; the motion is drawn here.
 
@@ -64,4 +63,4 @@ In January (the visitor’s local month), headlines switch to New Year, New Webs
 
 ## Artwork
 
-Hero, banner, storefront, village scenes, sleigh, trees, open gift boxes, snowman, scratch-hand, and the laptop still-life are original generated scenes, saved as WebP. Cut-out art uses a transparent background. The Ideentrix logo is the supplied dark-background mark, also saved as WebP. Section backgrounds below the hero are those snowy scenes, with a snow drift between them.
+Village houses, pines, sleigh, gift boxes, snowman, storefront, and device mockups are pure CSS. Stars, snow, and the scratch foil are canvas. The Ideentrix logo (`assets/logo.webp`) and favicon are the only image files.
